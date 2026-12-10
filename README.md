@@ -35,8 +35,8 @@ I build business software end to end: Odoo modules and accounting localizations,
 | Project | Description | Stack |
 | --- | --- | --- |
 | [breaker](https://github.com/gmaOCR/breaker) | Cost circuit-breaker for AI agents: set a hard budget on an agent run and stop it before it overspends. | Go |
-| [unidecode-rs](https://github.com/gmaOCR/unidecode-rs) | Unicode to ASCII transliteration, faithful to the Python implementation. | Rust |
-| [slugify-rs](https://github.com/gmaOCR/slugify-rs) | Simple and fast slugs for text. | Rust |
+| [unidecode-rs](https://github.com/gmaOCR/unidecode-rs) | Unicode to ASCII transliteration, faithful to the Python implementation. Python package on PyPI: [unidecode-pyo3](https://pypi.org/project/unidecode-pyo3/). | Rust, PyO3 |
+| [slugify-rs](https://github.com/gmaOCR/slugify-rs) | Simple and fast slugs for text. Python package on PyPI: [slugify-rs](https://pypi.org/project/slugify-rs/). | Rust, PyO3 |
 | [web_report_pdf_preview](https://github.com/TechDataGMA/web_report_pdf_preview) | Odoo 19 print preview for PDF reports: opens the report in a pdf.js dialog with Print and Download. | Odoo, JavaScript |
 | [robot-kit-enfants](https://github.com/gmaOCR/robot-kit-enfants) | Robotics workshop kit for ages 7 to 17: Raspberry Pi Pico 2 W, MicroBlocks, then MicroPython (in French). | MicroPython |
 | FenuaDeal ([Google Play](https://play.google.com/store/apps/details?id=com.fenuadeal.fenuadeal), [App Store](https://apps.apple.com/app/id6822443616)) | Classifieds marketplace app in production. | Flutter, Firebase |
